@@ -1,0 +1,88 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{font-family:Arial,sans-serif;background:#f0f4f8;color:#0f172a;line-height:1.5}
+.sayfa{max-width:1000px;margin:30px auto;background:#fff;border:1px solid #dde3ea;border-radius:30px;padding:30px}
+.ust{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid #e2e8f0;flex-wrap:wrap;gap:12px}
+.logo-alan{display:flex;align-items:center;gap:12px;font-size:20px}
+.logo{background:#16a34a;color:#fff;font-weight:bold;padding:12px;border-radius:10px}
+.menu a{color:#475569;text-decoration:none;margin-right:16px}
+.menu a:hover{color:#16a34a}
+.buton-koyu{background:#0f172a;color:#fff;text-decoration:none;padding:14px 22px;border-radius:12px}
+.hero{background:#0f172a;color:#fff;border-radius:30px;padding:40px;margin-top:25px}
+.etiket{display:inline-block;background:#f59e0b;color:#0f172a;font-weight:bold;font-size:14px;padding:14px 20px;border-radius:10px;margin-bottom:20px}
+.hero h1{font-size:70px;margin-bottom:15px}
+.hero p{color:#cbd5e1;font-size:18px}
+.buton-yesil{display:inline-block;background:#16a34a;color:#fff;text-decoration:none;padding:16px 26px;border-radius:12px;margin:25px 0 15px;font-size:18px}
+.sayilar{display:flex;gap:15px;margin-top:25px;flex-wrap:wrap}
+.sayi{background:#1e293b;border-radius:14px;padding:16px 22px}
+.sayi b{display:block;font-size:26px;color:#f59e0b}
+.sayi span{color:#cbd5e1;font-size:14px}
+.hakkimizda{background:#fff;color:#475569;border-radius:20px;padding:30px;margin-top:30px}
+.hakkimizda h2{color:#0f172a;margin-bottom:15px}
+.not{background:#fef3c7;color:#92400e;padding:14px 18px;border-radius:10px;margin-top:20px;display:inline-block}
+h2.baslik{margin:45px 0 18px;font-size:28px}
+.urunler{display:flex;gap:20px}
+.kutu{flex:1;background:#f8fafc;border:1px solid #dde3ea;border-radius:20px;padding:25px}
+.kutu h2{margin-bottom:18px}
+.kutu li{list-style:none;color:#475569;font-size:18px;margin-bottom:14px}
+.takimlar{display:flex;flex-wrap:wrap;gap:10px}
+.takim{background:#f8fafc;border:1px solid #dde3ea;padding:12px 20px;border-radius:30px;font-size:16px}
+.takim:hover{background:#16a34a;color:#fff;border-color:#16a34a}
+.ozellik{display:flex;gap:20px}
+.ozellik div{flex:1;border:1px solid #dde3ea;border-radius:20px;padding:22px}
+.ozellik h3{margin-bottom:8px}
+.ozellik p{color:#475569}
+details{background:#f8fafc;border:1px solid #dde3ea;border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin-top:10px;color:#475569}
+.bilgi{border:1px solid #dde3ea;border-radius:20px;padding:25px;margin-top:20px}
+.bilgi small{color:#64748b;font-weight:bold;display:block;margin-top:18px}
+.bilgi small:first-child{margin-top:0}
+.bilgi p{font-size:20px;margin-top:6px}
+.ara{display:inline-block;margin-top:20px}
+.projeler{display:flex;gap:20px}
+.proje{flex:1;border:1px solid #dde3ea;border-radius:20px;padding:22px;background:#f8fafc}
+.proje h3{margin:12px 0 8px}
+.proje p{color:#475569;font-size:15px}
+.durum{display:inline-block;font-size:13px;font-weight:bold;padding:6px 12px;border-radius:20px}
+.bitti{background:#dcfce7;color:#166534}
+.devam{background:#fef3c7;color:#92400e}
+.araclar{display:flex;gap:15px;flex-wrap:wrap}
+.arac{width:110px;text-align:center;border:1px solid #dde3ea;border-radius:16px;padding:14px 8px;background:#fff}
+.arac:hover{border-color:#16a34a}
+.foto{width:56px;height:56px;border-radius:10px;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:20px;border:3px solid #fff;box-shadow:0 0 0 1px #cbd5e1}
+.arac span{font-size:14px;color:#475569}
+@media (max-width:700px){.projeler{flex-direction:column}}
+.foto.resim{background:#fff;padding:5px;color:inherit}
+.foto img{width:100%;height:100%;object-fit:contain}
+.cesit{background:#f8fafc;border:1px solid #dde3ea;border-radius:20px;padding:22px}
+.cesit h3{margin-bottom:8px}
+.cesit p{color:#475569}
+.liste{margin-left:22px;color:#475569}
+.liste li{margin-bottom:10px}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border:4px solid rgba(255,255,255,.07);border-radius:50%}
+.hero-resim{position:absolute;right:40px;top:40px;width:300px;height:260px;pointer-events:none}
+.j1{position:absolute;right:0;top:25px;width:190px;transform:rotate(8deg)}
+.j2{position:absolute;right:130px;top:0;width:150px;transform:rotate(-12deg)}
+.mini{width:48px;height:48px;display:block;margin-bottom:8px}
+.saha{display:block;width:100%;height:170px;border-radius:20px;margin-top:30px}
+.manzara{display:block;width:100%;height:auto;border-radius:20px;margin-top:35px}
+.hero{background:linear-gradient(rgba(15,23,42,.78),rgba(15,23,42,.9)),url(FOTOGRAF_BURAYA) center/cover}
+.afis{position:relative;margin-top:35px}
+.afis img{width:100%;height:340px;object-fit:cover;border-radius:20px;display:block}
+.afis p{position:absolute;left:26px;bottom:20px;color:#fff;font-size:28px;font-weight:bold;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.galeri{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.galeri figure{margin:0;position:relative}
+.galeri img{width:100%;height:240px;object-fit:cover;border-radius:16px;display:block}
+.galeri figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(15,23,42,.65);color:#fff;padding:8px 14px;border-radius:0 0 16px 16px;font-size:14px}
+@media (max-width:700px){.afis img{height:200px}.afis p{font-size:20px}.galeri{grid-template-columns:1fr}.galeri img{height:200px}}
+.top-mini{width:18px;height:18px;vertical-align:middle;margin-right:6px}
+@media (max-width:700px){.hero-resim{right:10px;top:15px;transform:scale(.45);transform-origin:top right;opacity:.25}.saha{height:110px}}
+footer{text-align:center;color:#64748b;margin-top:35px;padding-top:20px;border-top:1px solid #e2e8f0;font-size:14px}
+@media (max-width:700px){
+.sayfa{margin:10px;padding:18px}
+.hero{padding:25px}
+.hero h1{font-size:48px}
+.urunler,.ozellik{flex-direction:column}
+}
